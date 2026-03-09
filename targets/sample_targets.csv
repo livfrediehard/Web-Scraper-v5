@@ -1,0 +1,11 @@
+domain,wait_time,screenshot_type,notes
+example.com,3,both,Sample target - basic test
+bbc.com,4,both,News site with cookie consent
+cnn.com,4,both,News site
+github.com,3,both,Developer platform
+wikipedia.org,2,both,Encyclopedia - no consent banner
+reuters.com,4,both,News with GDPR banner
+theguardian.com,4,both,UK news with consent
+nytimes.com,4,both,News - may have paywall popup
+espn.com,3,both,Sports site
+amazon.com,3,both,E-commerce
